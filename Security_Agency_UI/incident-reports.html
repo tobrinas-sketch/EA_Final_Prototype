@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incident Reporting and Escalation System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🛡️</span>
+                <h1>SecureGuard</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="guard-deployment.html">Guard Deployment</a></li>
+                <li><a href="incident-reports.html" class="active">Incident Reports</a></li>
+                <li><a href="equipment-insurance.html">Equipment Insurance</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <div class="sidebar"></div>
+        <div class="content">
+            <!-- Page Header -->
+            <section class="page-header">
+                <h2>Incident Reporting & Escalation System</h2>
+                <p>Report, track, and escalate security incidents</p>
+            </section>
+
+            <!-- Action Bar -->
+            <section class="action-bar">
+                <button class="btn btn-primary">+ Report New Incident</button>
+                <button class="btn btn-secondary">Export Reports</button>
+            </section>
+
+            <!-- Two Column Layout -->
+            <div class="two-column-layout">
+                <!-- Left Column: Incident Reporting Form -->
+                <div class="column">
+                    <section class="section-container form-section">
+                        <h3>Incident Report Form</h3>
+                        <form class="incident-form">
+                            <div class="form-group">
+                                <label for="incident-id">Incident ID:</label>
+                                <input type="text" id="incident-id" placeholder="Auto-generated" disabled>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="incident-type">Incident Type:</label>
+                                <select id="incident-type">
+                                    <option>-- Select Type --</option>
+                                    <option>Theft</option>
+                                    <option>Vandalism</option>
+                                    <option>Assault</option>
+                                    <option>Trespassing</option>
+                                    <option>Equipment Damage</option>
+                                    <option>Suspicious Activity</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="severity">Severity Level:</label>
+                                <select id="severity">
+                                    <option>-- Select Severity --</option>
+                                    <option>Low</option>
+                                    <option>Medium</option>
+                                    <option>High</option>
+                                    <option>Critical</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="location">Location:</label>
+                                <input type="text" id="location" placeholder="Incident location">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="date">Date & Time:</label>
+                                <input type="datetime-local" id="date">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="description">Description:</label>
+                                <textarea id="description" rows="5" placeholder="Detailed incident description..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reported-by">Reported By:</label>
+                                <input type="text" id="reported-by" placeholder="Guard name or ID">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Evidence/Attachments:</label>
+                                <div class="file-upload">
+                                    <input type="file" id="evidence" multiple disabled>
+                                    <p class="upload-hint">📎 (UI Placeholder - File upload disabled for prototype)</p>
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">Submit Incident</button>
+                                <button type="reset" class="btn btn-secondary">Clear Form</button>
+                            </div>
+                        </form>
+                    </section>
+                </div>
+
+                <!-- Right Column: Escalation Flow & Timeline -->
+                <div class="column">
+                    <section class="section-container">
+                        <h3>Escalation Flow Process</h3>
+                        <div class="escalation-timeline">
+                            <div class="timeline-step completed">
+                                <div class="step-circle">✓</div>
+                                <div class="step-content">
+                                    <h4>Reported</h4>
+                                    <p>Incident submitted by field personnel</p>
+                                    <span class="timestamp">Completed at 14:30</span>
+                                </div>
+                            </div>
+
+                            <div class="timeline-step completed">
+                                <div class="step-circle">✓</div>
+                                <div class="step-content">
+                                    <h4>Validated</h4>
+                                    <p>Manager reviews and validates incident details</p>
+                                    <span class="timestamp">Completed at 14:45</span>
+                                </div>
+                            </div>
+
+                            <div class="timeline-step active">
+                                <div class="step-circle">⚡</div>
+                                <div class="step-content">
+                                    <h4>Escalated</h4>
+                                    <p>Forwarded to senior management and authorities</p>
+                                    <span class="timestamp">In Progress</span>
+                                </div>
+                            </div>
+
+                            <div class="timeline-step">
+                                <div class="step-circle">→</div>
+                                <div class="step-content">
+                                    <h4>Resolved</h4>
+                                    <p>Incident closed with final status and documentation</p>
+                                    <span class="timestamp">Pending</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <!-- Active Incidents List -->
+            <section class="section-container">
+                <h3>Active Incidents</h3>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Incident ID</th>
+                                <th>Type</th>
+                                <th>Location</th>
+                                <th>Reported Date</th>
+                                <th>Severity</th>
+                                <th>Status</th>
+                                <th>Escalation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#INC-2025-0342</td>
+                                <td>Theft</td>
+                                <td>Mall Entrance</td>
+                                <td>2025-12-16 14:30</td>
+                                <td><span class="badge high-severity">High</span></td>
+                                <td><span class="badge escalated">Escalated</span></td>
+                                <td>
+                                    <div class="mini-progress">
+                                        <div class="progress-step completed">✓</div>
+                                        <div class="progress-step completed">✓</div>
+                                        <div class="progress-step active">⚡</div>
+                                        <div class="progress-step">→</div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#INC-2025-0341</td>
+                                <td>Suspicious Activity</td>
+                                <td>Parking Area</td>
+                                <td>2025-12-16 12:15</td>
+                                <td><span class="badge medium-severity">Medium</span></td>
+                                <td><span class="badge validated">Validated</span></td>
+                                <td>
+                                    <div class="mini-progress">
+                                        <div class="progress-step completed">✓</div>
+                                        <div class="progress-step completed">✓</div>
+                                        <div class="progress-step">→</div>
+                                        <div class="progress-step">→</div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#INC-2025-0340</td>
+                                <td>Vandalism</td>
+                                <td>Corridor B</td>
+                                <td>2025-12-16 10:45</td>
+                                <td><span class="badge low-severity">Low</span></td>
+                                <td><span class="badge reported">Reported</span></td>
+                                <td>
+                                    <div class="mini-progress">
+                                        <div class="progress-step completed">✓</div>
+                                        <div class="progress-step">→</div>
+                                        <div class="progress-step">→</div>
+                                        <div class="progress-step">→</div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#INC-2025-0339</td>
+                                <td>Equipment Damage</td>
+                                <td>Control Room</td>
+                                <td>2025-12-15 16:20</td>
+                                <td><span class="badge high-severity">High</span></td>
+                                <td><span class="badge resolved">Resolved</span></td>
+                                <td>
+                                    <div class="mini-progress">
+                                        <div class="progress-step completed">✓</div>
+                                        <div class="progress-step completed">✓</div>
+                                        <div class="progress-step completed">✓</div>
+                                        <div class="progress-step completed">✓</div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#INC-2025-0338</td>
+                                <td>Trespassing</td>
+                                <td>Restricted Area</td>
+                                <td>2025-12-15 08:30</td>
+                                <td><span class="badge critical-severity">Critical</span></td>
+                                <td><span class="badge resolved">Resolved</span></td>
+                                <td>
+                                    <div class="mini-progress">
+                                        <div class="progress-step completed">✓</div>
+                                        <div class="progress-step completed">✓</div>
+                                        <div class="progress-step completed">✓</div>
+                                        <div class="progress-step completed">✓</div>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Severity Level Guide -->
+            <section class="section-container">
+                <h3>Severity Level Reference</h3>
+                <div class="severity-guide">
+                    <div class="severity-item">
+                        <span class="badge low-severity">Low</span>
+                        <p>Minor incidents with minimal impact. Examples: Minor vandalism, suspicious activity reports</p>
+                    </div>
+                    <div class="severity-item">
+                        <span class="badge medium-severity">Medium</span>
+                        <p>Moderate incidents requiring investigation. Examples: Theft of low-value items, property damage</p>
+                    </div>
+                    <div class="severity-item">
+                        <span class="badge high-severity">High</span>
+                        <p>Serious incidents requiring immediate escalation. Examples: Assault, theft of valuable items</p>
+                    </div>
+                    <div class="severity-item">
+                        <span class="badge critical-severity">Critical</span>
+                        <p>Emergency situations requiring immediate response. Examples: Violence, weapons, life-threatening situations</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Security Agency Management System. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#privacy">Privacy Policy</a>
+            <a href="#terms">Terms of Service</a>
+            <a href="#support">Support</a>
+        </div>
+    </footer>
+</body>
+</html>

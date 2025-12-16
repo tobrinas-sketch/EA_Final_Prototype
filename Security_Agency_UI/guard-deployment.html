@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guard Deployment System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🛡️</span>
+                <h1>SecureGuard</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="guard-deployment.html" class="active">Guard Deployment</a></li>
+                <li><a href="incident-reports.html">Incident Reports</a></li>
+                <li><a href="equipment-insurance.html">Equipment Insurance</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <div class="sidebar"></div>
+        <div class="content">
+            <!-- Page Header -->
+            <section class="page-header">
+                <h2>Guard Deployment System</h2>
+                <p>Manage guard availability, assignments, and schedules</p>
+            </section>
+
+            <!-- Deployment Controls -->
+            <section class="action-bar">
+                <button class="btn btn-primary">+ New Deployment</button>
+                <button class="btn btn-secondary">Generate Schedule</button>
+                <button class="btn btn-secondary">Print Report</button>
+            </section>
+
+            <!-- Guard Availability Status -->
+            <section class="section-container">
+                <h3>Guard Availability Status</h3>
+                <div class="cards-grid">
+                    <div class="guard-card">
+                        <div class="guard-header">
+                            <div class="guard-avatar">👮</div>
+                            <div class="guard-info">
+                                <h4>John Smith</h4>
+                                <p class="guard-id">ID: GRD-001</p>
+                            </div>
+                        </div>
+                        <div class="guard-body">
+                            <p><strong>Position:</strong> Senior Guard</p>
+                            <p><strong>Experience:</strong> 5 years</p>
+                            <p><strong>Certifications:</strong> CCTV, First Aid</p>
+                        </div>
+                        <div class="guard-footer">
+                            <span class="badge available">Available</span>
+                        </div>
+                    </div>
+
+                    <div class="guard-card">
+                        <div class="guard-header">
+                            <div class="guard-avatar">👮</div>
+                            <div class="guard-info">
+                                <h4>Sarah Johnson</h4>
+                                <p class="guard-id">ID: GRD-002</p>
+                            </div>
+                        </div>
+                        <div class="guard-body">
+                            <p><strong>Position:</strong> Guard</p>
+                            <p><strong>Experience:</strong> 3 years</p>
+                            <p><strong>Certifications:</strong> CCTV, Security</p>
+                        </div>
+                        <div class="guard-footer">
+                            <span class="badge on-duty">On Duty</span>
+                        </div>
+                    </div>
+
+                    <div class="guard-card">
+                        <div class="guard-header">
+                            <div class="guard-avatar">👮</div>
+                            <div class="guard-info">
+                                <h4>Michael Chen</h4>
+                                <p class="guard-id">ID: GRD-003</p>
+                            </div>
+                        </div>
+                        <div class="guard-body">
+                            <p><strong>Position:</strong> Guard</p>
+                            <p><strong>Experience:</strong> 2 years</p>
+                            <p><strong>Certifications:</strong> First Aid</p>
+                        </div>
+                        <div class="guard-footer">
+                            <span class="badge on-duty">On Duty</span>
+                        </div>
+                    </div>
+
+                    <div class="guard-card">
+                        <div class="guard-header">
+                            <div class="guard-avatar">👮</div>
+                            <div class="guard-info">
+                                <h4>Emma Davis</h4>
+                                <p class="guard-id">ID: GRD-004</p>
+                            </div>
+                        </div>
+                        <div class="guard-body">
+                            <p><strong>Position:</strong> Guard</p>
+                            <p><strong>Experience:</strong> 4 years</p>
+                            <p><strong>Certifications:</strong> CCTV, Security, First Aid</p>
+                        </div>
+                        <div class="guard-footer">
+                            <span class="badge off-duty">Off Duty</span>
+                        </div>
+                    </div>
+
+                    <div class="guard-card">
+                        <div class="guard-header">
+                            <div class="guard-avatar">👮</div>
+                            <div class="guard-info">
+                                <h4>Robert Martinez</h4>
+                                <p class="guard-id">ID: GRD-005</p>
+                            </div>
+                        </div>
+                        <div class="guard-body">
+                            <p><strong>Position:</strong> Senior Guard</p>
+                            <p><strong>Experience:</strong> 6 years</p>
+                            <p><strong>Certifications:</strong> All Levels</p>
+                        </div>
+                        <div class="guard-footer">
+                            <span class="badge available">Available</span>
+                        </div>
+                    </div>
+
+                    <div class="guard-card">
+                        <div class="guard-header">
+                            <div class="guard-avatar">👮</div>
+                            <div class="guard-info">
+                                <h4>Lisa Anderson</h4>
+                                <p class="guard-id">ID: GRD-006</p>
+                            </div>
+                        </div>
+                        <div class="guard-body">
+                            <p><strong>Position:</strong> Guard</p>
+                            <p><strong>Experience:</strong> 1 year</p>
+                            <p><strong>Certifications:</strong> Security, First Aid</p>
+                        </div>
+                        <div class="guard-footer">
+                            <span class="badge available">Available</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Deployment Schedule -->
+            <section class="section-container">
+                <h3>Deployment Schedule</h3>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Location</th>
+                                <th>Assigned Guard</th>
+                                <th>Position</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2025-12-17</td>
+                                <td>08:00 - 16:00</td>
+                                <td>Downtown Mall</td>
+                                <td>John Smith (GRD-001)</td>
+                                <td>Entrance</td>
+                                <td><span class="badge confirmed">Confirmed</span></td>
+                            </tr>
+                            <tr>
+                                <td>2025-12-17</td>
+                                <td>16:00 - 00:00</td>
+                                <td>Downtown Mall</td>
+                                <td>Sarah Johnson (GRD-002)</td>
+                                <td>Entrance</td>
+                                <td><span class="badge confirmed">Confirmed</span></td>
+                            </tr>
+                            <tr>
+                                <td>2025-12-17</td>
+                                <td>08:00 - 16:00</td>
+                                <td>Airport Terminal B</td>
+                                <td>Michael Chen (GRD-003)</td>
+                                <td>Security Checkpoint</td>
+                                <td><span class="badge confirmed">Confirmed</span></td>
+                            </tr>
+                            <tr>
+                                <td>2025-12-17</td>
+                                <td>08:00 - 16:00</td>
+                                <td>Corporate Building</td>
+                                <td>Robert Martinez (GRD-005)</td>
+                                <td>Front Desk</td>
+                                <td><span class="badge confirmed">Confirmed</span></td>
+                            </tr>
+                            <tr>
+                                <td>2025-12-18</td>
+                                <td>08:00 - 16:00</td>
+                                <td>Downtown Mall</td>
+                                <td>Emma Davis (GRD-004)</td>
+                                <td>Parking Area</td>
+                                <td><span class="badge pending">Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td>2025-12-18</td>
+                                <td>16:00 - 00:00</td>
+                                <td>Airport Terminal A</td>
+                                <td>Lisa Anderson (GRD-006)</td>
+                                <td>Surveillance</td>
+                                <td><span class="badge pending">Pending</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Equipment Preparation Checklist -->
+            <section class="section-container">
+                <h3>Equipment Preparation Checklist</h3>
+                <div class="checklist-container">
+                    <div class="checklist-group">
+                        <h4>Standard Equipment (All Guards)</h4>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="radio" checked>
+                            <label for="radio">📻 Two-Way Radio</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="badge" checked>
+                            <label for="badge">🎫 ID Badge</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="vest" checked>
+                            <label for="vest">🦺 Protective Vest</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="flashlight" checked>
+                            <label for="flashlight">🔦 Flashlight</label>
+                        </div>
+                    </div>
+                    <div class="checklist-group">
+                        <h4>Location-Specific Equipment</h4>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="cctv" checked>
+                            <label for="cctv">📹 CCTV Access Card</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="log">
+                            <label for="log">📋 Incident Log Book</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="firstaid" checked>
+                            <label for="firstaid">🩹 First Aid Kit</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="documents">
+                            <label for="documents">📄 Location Documents</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Report Generation -->
+            <section class="section-container">
+                <h3>Report Generation</h3>
+                <div class="report-options">
+                    <div class="report-card">
+                        <h4>📊 Deployment Summary Report</h4>
+                        <p>Generate comprehensive deployment statistics and schedules</p>
+                        <button class="btn btn-primary">Generate Report</button>
+                    </div>
+                    <div class="report-card">
+                        <h4>👮 Guard Performance Report</h4>
+                        <p>Analyze guard availability and assignment history</p>
+                        <button class="btn btn-primary">Generate Report</button>
+                    </div>
+                    <div class="report-card">
+                        <h4>📈 Location Coverage Report</h4>
+                        <p>View coverage statistics across all assigned locations</p>
+                        <button class="btn btn-primary">Generate Report</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Security Agency Management System. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#privacy">Privacy Policy</a>
+            <a href="#terms">Terms of Service</a>
+            <a href="#support">Support</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipment Insurance Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🛡️</span>
+                <h1>SecureGuard</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="guard-deployment.html">Guard Deployment</a></li>
+                <li><a href="incident-reports.html">Incident Reports</a></li>
+                <li><a href="equipment-insurance.html" class="active">Equipment Insurance</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <div class="sidebar"></div>
+        <div class="content">
+            <!-- Page Header -->
+            <section class="page-header">
+                <h2>Equipment Insurance Tracker</h2>
+                <p>Manage equipment inventory, insurance policies, and claims</p>
+            </section>
+
+            <!-- Action Bar -->
+            <section class="action-bar">
+                <button class="btn btn-primary">+ Add Equipment</button>
+                <button class="btn btn-secondary">File Claim</button>
+                <button class="btn btn-secondary">Export Inventory</button>
+            </section>
+
+            <!-- KPI Cards -->
+            <section class="kpi-section">
+                <div class="kpi-card">
+                    <div class="kpi-icon">🛠️</div>
+                    <div class="kpi-content">
+                        <p class="kpi-label">Total Equipment</p>
+                        <p class="kpi-value">156</p>
+                    </div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-icon">✓</div>
+                    <div class="kpi-content">
+                        <p class="kpi-label">Insured</p>
+                        <p class="kpi-value">142</p>
+                    </div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-icon">⚠️</div>
+                    <div class="kpi-content">
+                        <p class="kpi-label">Damaged</p>
+                        <p class="kpi-value">8</p>
+                    </div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-icon">📋</div>
+                    <div class="kpi-content">
+                        <p class="kpi-label">Active Claims</p>
+                        <p class="kpi-value">5</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Equipment Inventory Table -->
+            <section class="section-container">
+                <h3>Equipment Inventory</h3>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Equipment ID</th>
+                                <th>Type</th>
+                                <th>Assigned To</th>
+                                <th>Status</th>
+                                <th>Insurance</th>
+                                <th>Replacement Cost</th>
+                                <th>Last Maintenance</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#EQ-0001</td>
+                                <td>Two-Way Radio</td>
+                                <td>John Smith (GRD-001)</td>
+                                <td><span class="badge issued">Issued</span></td>
+                                <td><span class="badge insured">Insured</span></td>
+                                <td>$450</td>
+                                <td>2025-11-20</td>
+                            </tr>
+                            <tr>
+                                <td>#EQ-0002</td>
+                                <td>Protective Vest</td>
+                                <td>Sarah Johnson (GRD-002)</td>
+                                <td><span class="badge issued">Issued</span></td>
+                                <td><span class="badge insured">Insured</span></td>
+                                <td>$280</td>
+                                <td>2025-10-15</td>
+                            </tr>
+                            <tr>
+                                <td>#EQ-0003</td>
+                                <td>Body Camera</td>
+                                <td>Michael Chen (GRD-003)</td>
+                                <td><span class="badge damaged">Damaged</span></td>
+                                <td><span class="badge insured">Insured</span></td>
+                                <td>$680</td>
+                                <td>2025-09-10</td>
+                            </tr>
+                            <tr>
+                                <td>#EQ-0004</td>
+                                <td>Flashlight</td>
+                                <td>Emma Davis (GRD-004)</td>
+                                <td><span class="badge issued">Issued</span></td>
+                                <td><span class="badge insured">Insured</span></td>
+                                <td>$120</td>
+                                <td>2025-12-01</td>
+                            </tr>
+                            <tr>
+                                <td>#EQ-0005</td>
+                                <td>CCTV Monitor</td>
+                                <td>Control Room</td>
+                                <td><span class="badge lost">Lost</span></td>
+                                <td><span class="badge insured">Insured</span></td>
+                                <td>$950</td>
+                                <td>2025-08-25</td>
+                            </tr>
+                            <tr>
+                                <td>#EQ-0006</td>
+                                <td>Two-Way Radio</td>
+                                <td>Robert Martinez (GRD-005)</td>
+                                <td><span class="badge issued">Issued</span></td>
+                                <td><span class="badge insured">Insured</span></td>
+                                <td>$450</td>
+                                <td>2025-11-18</td>
+                            </tr>
+                            <tr>
+                                <td>#EQ-0007</td>
+                                <td>Access Card Reader</td>
+                                <td>Main Gate</td>
+                                <td><span class="badge damaged">Damaged</span></td>
+                                <td><span class="badge uninsured">Not Insured</span></td>
+                                <td>$720</td>
+                                <td>2025-07-05</td>
+                            </tr>
+                            <tr>
+                                <td>#EQ-0008</td>
+                                <td>First Aid Kit</td>
+                                <td>Lisa Anderson (GRD-006)</td>
+                                <td><span class="badge issued">Issued</span></td>
+                                <td><span class="badge insured">Insured</span></td>
+                                <td>$95</td>
+                                <td>2025-06-12</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Equipment Usage Tracking -->
+            <section class="section-container">
+                <h3>Equipment Usage & Maintenance</h3>
+                <div class="cards-grid">
+                    <div class="equipment-card">
+                        <div class="equipment-icon">📻</div>
+                        <h4>Two-Way Radios</h4>
+                        <div class="equipment-stats">
+                            <p><strong>Total:</strong> 24 units</p>
+                            <p><strong>Issued:</strong> 22 units</p>
+                            <p><strong>In Maintenance:</strong> 2 units</p>
+                            <p><strong>Coverage:</strong> 92%</p>
+                        </div>
+                        <span class="badge completed">Good Condition</span>
+                    </div>
+
+                    <div class="equipment-card">
+                        <div class="equipment-icon">🦺</div>
+                        <h4>Protective Vests</h4>
+                        <div class="equipment-stats">
+                            <p><strong>Total:</strong> 18 units</p>
+                            <p><strong>Issued:</strong> 16 units</p>
+                            <p><strong>In Maintenance:</strong> 1 unit</p>
+                            <p><strong>Coverage:</strong> 89%</p>
+                        </div>
+                        <span class="badge completed">Good Condition</span>
+                    </div>
+
+                    <div class="equipment-card">
+                        <div class="equipment-icon">📹</div>
+                        <h4>Body Cameras</h4>
+                        <div class="equipment-stats">
+                            <p><strong>Total:</strong> 12 units</p>
+                            <p><strong>Issued:</strong> 10 units</p>
+                            <p><strong>In Maintenance:</strong> 1 unit</p>
+                            <p><strong>Damaged:</strong> 1 unit</p>
+                        </div>
+                        <span class="badge warning">Needs Attention</span>
+                    </div>
+
+                    <div class="equipment-card">
+                        <div class="equipment-icon">📷</div>
+                        <h4>CCTV Systems</h4>
+                        <div class="equipment-stats">
+                            <p><strong>Total:</strong> 36 units</p>
+                            <p><strong>Active:</strong> 34 units</p>
+                            <p><strong>Offline:</strong> 1 unit</p>
+                            <p><strong>Lost:</strong> 1 unit</p>
+                        </div>
+                        <span class="badge warning">Needs Attention</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Insurance Policies -->
+            <section class="section-container">
+                <h3>Insurance Policy Information</h3>
+                <div class="policy-section">
+                    <div class="policy-card">
+                        <div class="policy-header">
+                            <h4>All-Equipment Coverage Plan</h4>
+                            <span class="policy-id">POL-2025-001</span>
+                        </div>
+                        <div class="policy-body">
+                            <p><strong>Provider:</strong> SecureInsure Inc.</p>
+                            <p><strong>Coverage:</strong> All equipment types</p>
+                            <p><strong>Coverage Limit:</strong> $150,000</p>
+                            <p><strong>Deductible:</strong> $500 per claim</p>
+                            <p><strong>Valid From:</strong> 2025-01-15</p>
+                            <p><strong>Valid Until:</strong> 2026-01-14</p>
+                            <p><strong>Premium:</strong> $8,500/year</p>
+                        </div>
+                        <div class="policy-footer">
+                            <span class="badge policy-active">Active</span>
+                            <button class="btn btn-secondary btn-small">View Details</button>
+                        </div>
+                    </div>
+
+                    <div class="policy-card">
+                        <div class="policy-header">
+                            <h4>High-Value Equipment Plan</h4>
+                            <span class="policy-id">POL-2025-002</span>
+                        </div>
+                        <div class="policy-body">
+                            <p><strong>Provider:</strong> Elite Coverage Group</p>
+                            <p><strong>Coverage:</strong> CCTV, Monitors, Readers</p>
+                            <p><strong>Coverage Limit:</strong> $75,000</p>
+                            <p><strong>Deductible:</strong> $750 per claim</p>
+                            <p><strong>Valid From:</strong> 2025-03-01</p>
+                            <p><strong>Valid Until:</strong> 2026-02-28</p>
+                            <p><strong>Premium:</strong> $5,200/year</p>
+                        </div>
+                        <div class="policy-footer">
+                            <span class="badge policy-active">Active</span>
+                            <button class="btn btn-secondary btn-small">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Claims Tracking -->
+            <section class="section-container">
+                <h3>Insurance Claims Status</h3>
+                <div class="claims-container">
+                    <div class="claim-card">
+                        <div class="claim-header">
+                            <span class="claim-id">CLM-2025-0156</span>
+                            <span class="badge approved">Approved</span>
+                        </div>
+                        <div class="claim-body">
+                            <p><strong>Equipment:</strong> Body Camera #EQ-0003</p>
+                            <p><strong>Incident:</strong> #INC-2025-0339</p>
+                            <p><strong>Claim Amount:</strong> $680</p>
+                            <p><strong>Filed Date:</strong> 2025-12-10</p>
+                            <p><strong>Approval Date:</strong> 2025-12-14</p>
+                            <p><strong>Status:</strong> Approved - Payment Processed</p>
+                        </div>
+                    </div>
+
+                    <div class="claim-card">
+                        <div class="claim-header">
+                            <span class="claim-id">CLM-2025-0155</span>
+                            <span class="badge pending">Pending Review</span>
+                        </div>
+                        <div class="claim-body">
+                            <p><strong>Equipment:</strong> CCTV Monitor #EQ-0005</p>
+                            <p><strong>Incident:</strong> #INC-2025-0337</p>
+                            <p><strong>Claim Amount:</strong> $950</p>
+                            <p><strong>Filed Date:</strong> 2025-12-12</p>
+                            <p><strong>Expected Review:</strong> 2025-12-20</p>
+                            <p><strong>Status:</strong> Under Review by Insurer</p>
+                        </div>
+                    </div>
+
+                    <div class="claim-card">
+                        <div class="claim-header">
+                            <span class="claim-id">CLM-2025-0154</span>
+                            <span class="badge rejected">Rejected</span>
+                        </div>
+                        <div class="claim-body">
+                            <p><strong>Equipment:</strong> Access Card Reader #EQ-0007</p>
+                            <p><strong>Incident:</strong> #INC-2025-0336</p>
+                            <p><strong>Claim Amount:</strong> $720</p>
+                            <p><strong>Filed Date:</strong> 2025-12-08</p>
+                            <p><strong>Rejection Date:</strong> 2025-12-13</p>
+                            <p><strong>Reason:</strong> Equipment not covered under current policy</p>
+                        </div>
+                    </div>
+
+                    <div class="claim-card">
+                        <div class="claim-header">
+                            <span class="claim-id">CLM-2025-0153</span>
+                            <span class="badge approved">Approved</span>
+                        </div>
+                        <div class="claim-body">
+                            <p><strong>Equipment:</strong> Two-Way Radio #EQ-0010</p>
+                            <p><strong>Incident:</strong> #INC-2025-0335</p>
+                            <p><strong>Claim Amount:</strong> $450</p>
+                            <p><strong>Filed Date:</strong> 2025-12-05</p>
+                            <p><strong>Approval Date:</strong> 2025-12-11</p>
+                            <p><strong>Status:</strong> Payment Complete</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Status Indicators Guide -->
+            <section class="section-container">
+                <h3>Status & Condition Indicators</h3>
+                <div class="status-guide">
+                    <div class="status-row">
+                        <span class="badge issued">Issued</span>
+                        <p>Equipment currently issued to personnel and in active use</p>
+                    </div>
+                    <div class="status-row">
+                        <span class="badge damaged">Damaged</span>
+                        <p>Equipment damaged but repairable; submitted for claim</p>
+                    </div>
+                    <div class="status-row">
+                        <span class="badge lost">Lost</span>
+                        <p>Equipment missing; claim filed with insurance</p>
+                    </div>
+                    <div class="status-row">
+                        <span class="badge insured">Insured</span>
+                        <p>Equipment covered under active insurance policy</p>
+                    </div>
+                    <div class="status-row">
+                        <span class="badge uninsured">Not Insured</span>
+                        <p>Equipment not currently covered by insurance</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Data Flow Diagram -->
+            <section class="section-container">
+                <h3>System Integration: Equipment & Incident Connection</h3>
+                <div class="integration-diagram">
+                    <div class="diagram-box">
+                        <h4>Guard Deployment</h4>
+                        <p>Guard issued equipment at deployment</p>
+                    </div>
+                    <div class="diagram-arrow">↓</div>
+                    <div class="diagram-box">
+                        <h4>Incident Occurs</h4>
+                        <p>Equipment damaged/lost during incident</p>
+                    </div>
+                    <div class="diagram-arrow">↓</div>
+                    <div class="diagram-box">
+                        <h4>Incident Report Filed</h4>
+                        <p>Report linked to equipment</p>
+                    </div>
+                    <div class="diagram-arrow">↓</div>
+                    <div class="diagram-box">
+                        <h4>Claim Generated</h4>
+                        <p>Insurance claim filed automatically</p>
+                    </div>
+                    <div class="diagram-arrow">↓</div>
+                    <div class="diagram-box">
+                        <h4>Claim Processed</h4>
+                        <p>Insurance company reviews & approves/rejects</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Security Agency Management System. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#privacy">Privacy Policy</a>
+            <a href="#terms">Terms of Service</a>
+            <a href="#support">Support</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Agency Management System - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🛡️</span>
+                <h1>SecureGuard</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Dashboard</a></li>
+                <li><a href="guard-deployment.html">Guard Deployment</a></li>
+                <li><a href="incident-reports.html">Incident Reports</a></li>
+                <li><a href="equipment-insurance.html">Equipment Insurance</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <div class="sidebar"></div>
+        <div class="content">
+            <!-- Dashboard Header -->
+            <section class="page-header">
+                <h2>Dashboard</h2>
+                <p>System Overview & Key Metrics</p>
+            </section>
+
+            <!-- KPI Cards -->
+            <section class="kpi-section">
+                <div class="kpi-card">
+                    <div class="kpi-icon">👮</div>
+                    <div class="kpi-content">
+                        <p class="kpi-label">Active Guards</p>
+                        <p class="kpi-value">24</p>
+                    </div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-icon">⚠️</div>
+                    <div class="kpi-content">
+                        <p class="kpi-label">Open Incidents</p>
+                        <p class="kpi-value">3</p>
+                    </div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-icon">🛠️</div>
+                    <div class="kpi-content">
+                        <p class="kpi-label">Equipment Tracked</p>
+                        <p class="kpi-value">156</p>
+                    </div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-icon">📋</div>
+                    <div class="kpi-content">
+                        <p class="kpi-label">Active Claims</p>
+                        <p class="kpi-value">5</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- System Overview Section -->
+            <section class="system-overview">
+                <h3>System Architecture Overview</h3>
+                <div class="architecture-diagram">
+                    <div class="system-box">
+                        <div class="system-header">Guard Deployment</div>
+                        <div class="system-content">
+                            <p>✓ Deployment Schedule</p>
+                            <p>✓ Guard Availability</p>
+                            <p>✓ Location Assignment</p>
+                        </div>
+                    </div>
+                    <div class="connection-arrow">→</div>
+                    <div class="system-box">
+                        <div class="system-header">Incident Reporting</div>
+                        <div class="system-content">
+                            <p>✓ Report Creation</p>
+                            <p>✓ Escalation Flow</p>
+                            <p>✓ Evidence Tracking</p>
+                        </div>
+                    </div>
+                    <div class="connection-arrow">→</div>
+                    <div class="system-box">
+                        <div class="system-header">Equipment Insurance</div>
+                        <div class="system-content">
+                            <p>✓ Inventory Tracking</p>
+                            <p>✓ Claims Management</p>
+                            <p>✓ Insurance Status</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Activity -->
+            <section class="recent-activity">
+                <h3>Recent Activity</h3>
+                <div class="activity-feed">
+                    <div class="activity-item">
+                        <span class="activity-badge deployed">Deployment</span>
+                        <span class="activity-text">Guard John Smith deployed to Downtown Location</span>
+                        <span class="activity-time">2 hours ago</span>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-badge incident">Incident</span>
+                        <span class="activity-text">Incident #INC-2025-0342 reported at Mall Entrance</span>
+                        <span class="activity-time">4 hours ago</span>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-badge equipment">Equipment</span>
+                        <span class="activity-text">Radio Unit #EQ-5234 returned from service</span>
+                        <span class="activity-time">6 hours ago</span>
+                    </div>
+                    <div class="activity-item">
+                        <span class="activity-badge claim">Claim</span>
+                        <span class="activity-text">Insurance claim #CLM-2025-0156 approved</span>
+                        <span class="activity-time">1 day ago</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Stats Table -->
+            <section class="quick-stats">
+                <h3>Today's Summary</h3>
+                <table class="summary-table">
+                    <thead>
+                        <tr>
+                            <th>Metric</th>
+                            <th>Value</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Guards On Duty</td>
+                            <td>18</td>
+                            <td><span class="badge on-duty">On Duty</span></td>
+                        </tr>
+                        <tr>
+                            <td>Deployments Completed</td>
+                            <td>12</td>
+                            <td><span class="badge completed">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>Incidents Reported</td>
+                            <td>3</td>
+                            <td><span class="badge medium-severity">Medium</span></td>
+                        </tr>
+                        <tr>
+                            <td>Equipment Issues</td>
+                            <td>2</td>
+                            <td><span class="badge low-severity">Low</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Security Agency Management System. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#privacy">Privacy Policy</a>
+            <a href="#terms">Terms of Service</a>
+            <a href="#support">Support</a>
+        </div>
+    </footer>
+</body>
+</html>
